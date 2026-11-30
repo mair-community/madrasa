@@ -1,5 +1,43 @@
 [
   {
+  "program_id": "usms-estbm-bachelor-ai-data-science",
+  "name": "Artificial Intelligence Engineering and Data Science",
+  "level": "Bachelor",
+  "degree_type": "Bachelor",
+  "host_institution": [
+    "Sultan Moulay Slimane University"
+  ],
+  "unit": [
+    "EST of Beni Mellal"
+  ],
+  "city": "Beni Mellal",
+  "region": "Beni Mellal-Khenifra",
+  "mode": "in_person",
+  "duration_years": 1,
+  "language": [
+    "French"
+  ],
+  "tuition": "public",
+  "tuition_amount_mad": null,
+  "admission": [
+    "Bac+2",
+    "Selective admission",
+    "Written examination"
+  ],
+  "domains": [
+    "AI",
+    "Data Science",
+    "Machine Learning",
+    "Deep Learning"
+  ],
+  "status": "active",
+  "url": [
+    "https://estbm.ac.ma/formation-tm.php"
+  ],
+  "last_checked": "2026-11-30",
+  "notes": "EST Beni Mellal offers both a two-year DUT (Bac+2) in Ingénierie des Données et Intelligence Artificielle and a one-year Bachelor (Bac+3) in Ingénierie de l'intelligence artificielle et Data science."
+},
+{
     "program_id": "inpt-master-data-ia",
     "name": "Data and Artificial intelligence",
     "level": "Master",
