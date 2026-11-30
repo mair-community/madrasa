@@ -756,21 +756,31 @@
     "region": "Souss-Massa",
     "mode": "in_person",
     "duration_years": 2,
-    "language": ["French"],
+    "language": [
+      "French"
+    ],
     "tuition": "public",
     "tuition_amount_mad": null,
     "admission": ["Bachelor's degree or equivalent"],
     "domains": [
       "Big Data",
       "Artificial Intelligence",
-      "Machine Learning"
+      "Machine Learning",
+      "Data Science",
+      "Computer Vision",
+      "Cloud",
+      "Data Mining",
+      "Cybersecurity",
+      "Blockchain",
+      "NLP",
+      "Internet of Things"
     ],
     "status": "active",
     "url": [
-      "https://www.uiz.ac.ma/node/838"
+      "https://fsat.uiz.ac.ma/announcements/83"
     ],
-    "last_checked": "2026-06-23",
-    "notes": null
+    "last_checked": "2026-11-30",
+    "notes": "Curriculum and admission information updated from the official 2026-2027 BDIA program brochure."
   },
   {
     "program_id": "uae-fstt-mst-iasd",
